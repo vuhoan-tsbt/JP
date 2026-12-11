@@ -1,0 +1,1065 @@
+[
+ {
+  "id": "n3-tu-31",
+  "cap": "N3",
+  "phan": "tu",
+  "title": "Bài 31 — Khái niệm và tính chất bậc N3",
+  "note": "Danh từ trừu tượng và tính từ な hay ra trong bài đọc N3.",
+  "ly": [
+   {
+    "tieu_de": "Danh từ trừu tượng hay đi với する",
+    "noi_dung": "Nhiều danh từ Hán tự hai chữ thêm する là thành động từ: 影響する ảnh hưởng, 判断する phán đoán, 想像する tưởng tượng. Khi chỉ dùng như danh từ thì đi với が ある hoặc を 与える.",
+    "vi_du": [
+     {
+      "ja": "天気が売り上げに影響します。",
+      "vi": "Thời tiết ảnh hưởng tới doanh thu."
+     },
+     {
+      "ja": "この本は大きな影響を与えました。",
+      "vi": "Cuốn sách này đã tạo ảnh hưởng lớn."
+     }
+    ]
+   },
+   {
+    "tieu_de": "性・的・化 ba hậu tố tạo danh từ trừu tượng",
+    "noi_dung": "～性 là tính chất （可能性 khả năng）, ～的 biến danh từ thành tính từ な （具体的 cụ thể）, ～化 là sự biến thành （国際化 quốc tế hoá）. Nhận ra ba hậu tố này thì đoán nghĩa từ mới rất nhanh.",
+    "vi_du": [
+     {
+      "ja": "成功する可能性は高いです。",
+      "vi": "Khả năng thành công thì cao."
+     },
+     {
+      "ja": "もっと具体的に説明してください。",
+      "vi": "Hãy giải thích cụ thể hơn."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Tính từ な đứng trước danh từ và trước động từ",
+    "noi_dung": "Trước danh từ thêm な: 正確な時間. Làm trạng từ thì thêm に: 正確に書く. Nhiều tính từ な gốc Hán tự cũng dùng được như danh từ: 安全を守る giữ an toàn.",
+    "vi_du": [
+     {
+      "ja": "正確に書いてください。",
+      "vi": "Hãy viết chính xác."
+     },
+     {
+      "ja": "安全な場所に移動しましょう。",
+      "vi": "Hãy di chuyển tới nơi an toàn."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Cặp tính từ dễ lẫn",
+    "noi_dung": "確か là có vẻ chắc, 確実 là chắc chắn có căn cứ. 複雑 phức tạp nói về cấu trúc, 面倒 rắc rối nói về việc làm mất công. Đề N3 hay hỏi đúng cặp này.",
+    "vi_du": [
+     {
+      "ja": "手続きが面倒です。",
+      "vi": "Thủ tục rắc rối."
+     },
+     {
+      "ja": "合格は確実です。",
+      "vi": "Việc đỗ là chắc chắn."
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "t": "判断",
+    "d": "はんだん",
+    "r": "handan",
+    "v": "sự phán đoán",
+    "p": "danh từ",
+    "vd": "自分で判断してください。",
+    "vdv": "Hãy tự mình phán đoán.",
+    "a": 0.0,
+    "al": 0.744,
+    "va": 0.744,
+    "val": 2.112
+   },
+   {
+    "t": "想像",
+    "d": "そうぞう",
+    "r": "souzou",
+    "v": "sự tưởng tượng",
+    "p": "danh từ",
+    "vd": "想像していたより広いです。",
+    "vdv": "Rộng hơn tôi đã tưởng tượng.",
+    "a": 2.856,
+    "al": 0.84,
+    "va": 3.696,
+    "val": 2.184
+   },
+   {
+    "t": "必要性",
+    "d": "ひつようせい",
+    "r": "hitsuyousei",
+    "v": "tính cần thiết",
+    "p": "danh từ",
+    "vd": "改革の必要性を感じます。",
+    "vdv": "Tôi thấy cải cách là cần thiết.",
+    "a": 5.88,
+    "al": 1.152,
+    "va": 7.032,
+    "val": 2.472
+   },
+   {
+    "t": "国際化",
+    "d": "こくさいか",
+    "r": "kokusaika",
+    "v": "sự quốc tế hoá",
+    "p": "danh từ",
+    "vd": "社会の国際化が進んでいます。",
+    "vdv": "Sự quốc tế hoá của xã hội đang tiến triển.",
+    "a": 9.504,
+    "al": 0.96,
+    "va": 10.464,
+    "val": 2.592
+   },
+   {
+    "t": "範囲",
+    "d": "はんい",
+    "r": "han'i",
+    "v": "phạm vi",
+    "p": "danh từ",
+    "vd": "試験の範囲を教えてください。",
+    "vdv": "Hãy cho tôi biết phạm vi thi.",
+    "a": 13.056,
+    "al": 0.648,
+    "va": 13.704,
+    "val": 2.4
+   },
+   {
+    "t": "現象",
+    "d": "げんしょう",
+    "r": "genshou",
+    "v": "hiện tượng",
+    "p": "danh từ",
+    "vd": "珍しい現象が見られました。",
+    "vdv": "Đã thấy một hiện tượng lạ.",
+    "a": 16.104,
+    "al": 0.816,
+    "va": 16.92,
+    "val": 2.376
+   },
+   {
+    "t": "性質",
+    "d": "せいしつ",
+    "r": "seishitsu",
+    "v": "tính chất",
+    "p": "danh từ",
+    "vd": "この金属は柔らかい性質があります。",
+    "vdv": "Kim loại này có tính chất mềm.",
+    "a": 19.296,
+    "al": 0.864,
+    "va": 20.16,
+    "val": 3.288
+   },
+   {
+    "t": "価値",
+    "d": "かち",
+    "r": "kachi",
+    "v": "giá trị",
+    "p": "danh từ",
+    "vd": "この絵には価値があります。",
+    "vdv": "Bức tranh này có giá trị.",
+    "a": 23.448,
+    "al": 0.6,
+    "va": 24.048,
+    "val": 1.944
+   },
+   {
+    "t": "意義",
+    "d": "いぎ",
+    "r": "igi",
+    "v": "ý nghĩa, giá trị",
+    "p": "danh từ",
+    "vd": "この活動の意義は大きいです。",
+    "vdv": "Ý nghĩa của hoạt động này rất lớn.",
+    "a": 25.992,
+    "al": 0.552,
+    "va": 26.544,
+    "val": 2.4
+   },
+   {
+    "t": "手段",
+    "d": "しゅだん",
+    "r": "shudan",
+    "v": "phương tiện, cách thức",
+    "p": "danh từ",
+    "vd": "ほかに手段がありません。",
+    "vdv": "Không còn cách nào khác.",
+    "a": 28.944,
+    "al": 0.672,
+    "va": 29.616,
+    "val": 1.824
+   },
+   {
+    "t": "要素",
+    "d": "ようそ",
+    "r": "youso",
+    "v": "yếu tố",
+    "p": "danh từ",
+    "vd": "成功には運の要素もあります。",
+    "vdv": "Thành công cũng có yếu tố may mắn.",
+    "a": 31.44,
+    "al": 0.672,
+    "va": 32.112,
+    "val": 2.664
+   },
+   {
+    "t": "構造",
+    "d": "こうぞう",
+    "r": "kouzou",
+    "v": "cấu trúc",
+    "p": "danh từ",
+    "vd": "建物の構造を調べます。",
+    "vdv": "Tôi tìm hiểu cấu trúc toà nhà.",
+    "a": 34.776,
+    "al": 0.768,
+    "va": 35.544,
+    "val": 2.232
+   },
+   {
+    "t": "仕組み",
+    "d": "しくみ",
+    "r": "shikumi",
+    "v": "cơ chế, cách vận hành",
+    "p": "danh từ",
+    "vd": "この機械の仕組みは簡単です。",
+    "vdv": "Cơ chế của máy này đơn giản.",
+    "a": 37.776,
+    "al": 0.744,
+    "va": 38.52,
+    "val": 2.472
+   },
+   {
+    "t": "背景",
+    "d": "はいけい",
+    "r": "haikei",
+    "v": "bối cảnh",
+    "p": "danh từ",
+    "vd": "事件の背景を説明します。",
+    "vdv": "Tôi giải thích bối cảnh vụ việc.",
+    "a": 40.992,
+    "al": 0.744,
+    "va": 41.736,
+    "val": 2.52
+   },
+   {
+    "t": "成果",
+    "d": "せいか",
+    "r": "seika",
+    "v": "thành quả",
+    "p": "danh từ",
+    "vd": "努力の成果が出ました。",
+    "vdv": "Thành quả của nỗ lực đã hiện ra.",
+    "a": 44.256,
+    "al": 0.768,
+    "va": 45.024,
+    "val": 1.968
+   },
+   {
+    "t": "区別",
+    "d": "くべつ",
+    "r": "kubetsu",
+    "v": "sự phân biệt",
+    "p": "danh từ",
+    "vd": "二つの区別がつきません。",
+    "vdv": "Tôi không phân biệt được hai cái.",
+    "a": 46.992,
+    "al": 0.744,
+    "va": 47.736,
+    "val": 2.04
+   },
+   {
+    "t": "確実",
+    "d": "かくじつ",
+    "r": "kakujitsu",
+    "v": "chắc chắn",
+    "p": "tính từ な",
+    "vd": "確実な方法を選びます。",
+    "vdv": "Tôi chọn cách chắc chắn.",
+    "a": 49.776,
+    "al": 0.888,
+    "va": 50.664,
+    "val": 2.28
+   },
+   {
+    "t": "重大",
+    "d": "じゅうだい",
+    "r": "juudai",
+    "v": "trọng đại, nghiêm trọng",
+    "p": "tính từ な",
+    "vd": "重大な問題が起きました。",
+    "vdv": "Một vấn đề nghiêm trọng đã xảy ra.",
+    "a": 52.944,
+    "al": 0.744,
+    "va": 53.688,
+    "val": 2.088
+   },
+   {
+    "t": "活発",
+    "d": "かっぱつ",
+    "r": "kappatsu",
+    "v": "hoạt bát",
+    "p": "tính từ な",
+    "vd": "活発な子どもですね。",
+    "vdv": "Đứa trẻ hoạt bát nhỉ.",
+    "a": 55.776,
+    "al": 0.888,
+    "va": 56.664,
+    "val": 1.776
+   },
+   {
+    "t": "個人的",
+    "d": "こじんてき",
+    "r": "kojinteki",
+    "v": "mang tính cá nhân",
+    "p": "tính từ な",
+    "vd": "個人的な意見を言います。",
+    "vdv": "Tôi nói ý kiến cá nhân.",
+    "a": 58.44,
+    "al": 0.984,
+    "va": 59.424,
+    "val": 2.136
+   },
+   {
+    "t": "上品",
+    "d": "じょうひん",
+    "r": "jouhin",
+    "v": "sang, nhã nhặn",
+    "p": "tính từ な",
+    "vd": "上品な話し方をします。",
+    "vdv": "Cô ấy nói chuyện nhã nhặn.",
+    "a": 61.56,
+    "al": 0.792,
+    "va": 62.352,
+    "val": 2.184
+   },
+   {
+    "t": "生意気",
+    "d": "なまいき",
+    "r": "namaiki",
+    "v": "ngạo, tự cho mình hơn",
+    "p": "tính từ な",
+    "vd": "生意気な口の利き方をしないで。",
+    "vdv": "Đừng nói chuyện ngạo thế.",
+    "a": 64.536,
+    "al": 0.888,
+    "va": 65.424,
+    "val": 2.616
+   },
+   {
+    "t": "大胆",
+    "d": "だいたん",
+    "r": "daitan",
+    "v": "mạnh dạn, gan",
+    "p": "tính từ な",
+    "vd": "大胆な計画を出しました。",
+    "vdv": "Anh ấy đưa ra kế hoạch mạnh dạn.",
+    "a": 68.04,
+    "al": 0.72,
+    "va": 68.76,
+    "val": 2.28
+   },
+   {
+    "t": "快適",
+    "d": "かいてき",
+    "r": "kaiteki",
+    "v": "dễ chịu, thoải mái",
+    "p": "tính từ な",
+    "vd": "快適な部屋に泊まりました。",
+    "vdv": "Tôi ở một phòng thoải mái.",
+    "a": 71.04,
+    "al": 0.792,
+    "va": 71.832,
+    "val": 2.112
+   },
+   {
+    "t": "手軽",
+    "d": "てがる",
+    "r": "tegaru",
+    "v": "dễ dàng, gọn nhẹ",
+    "p": "tính từ な",
+    "vd": "手軽に作れる料理です。",
+    "vdv": "Là món làm dễ dàng.",
+    "a": 73.944,
+    "al": 0.624,
+    "va": 74.568,
+    "val": 1.968
+   },
+   {
+    "t": "余計",
+    "d": "よけい",
+    "r": "yokei",
+    "v": "thừa, dư",
+    "p": "tính từ な",
+    "vd": "余計なことを言いました。",
+    "vdv": "Tôi đã nói điều thừa.",
+    "a": 76.536,
+    "al": 0.696,
+    "va": 77.232,
+    "val": 1.896
+   },
+   {
+    "t": "めちゃくちゃ",
+    "d": "めちゃくちゃ",
+    "r": "mechakucha",
+    "v": "tan tành, loạn",
+    "p": "tính từ な",
+    "vd": "部屋がめちゃくちゃです。",
+    "vdv": "Phòng loạn hết cả.",
+    "a": 79.128,
+    "al": 0.912,
+    "va": 80.04,
+    "val": 1.608
+   }
+  ],
+  "mp3": "n3-tu-31.mp3",
+  "dur": 81.65
+ },
+ {
+  "id": "n3-tu-32",
+  "cap": "N3",
+  "phan": "tu",
+  "title": "Bài 32 — Động từ cặp, trường học và thời tiết",
+  "note": "Cặp tự động - tha động, từ về trường lớp và bản tin thời tiết.",
+  "ly": [
+   {
+    "tieu_de": "Tự động từ đi với が, tha động từ đi với を",
+    "noi_dung": "Tự động từ nói việc tự xảy ra: ドアが開く cửa mở. Tha động từ nói có người làm: ドアを開ける mở cửa. Nhìn trợ từ が hay を là biết chọn vế nào.",
+    "vi_du": [
+     {
+      "ja": "風でドアが開きました。",
+      "vi": "Cửa mở ra vì gió."
+     },
+     {
+      "ja": "私がドアを開けました。",
+      "vi": "Tôi đã mở cửa."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Quy luật đuôi hay gặp",
+    "noi_dung": "Rất nhiều cặp theo khuôn: ～れる tự động và ～す tha động （倒れる・倒す）, ～る tự động và ～せる tha động （乗る・乗せる）, ～まる tự động và ～める tha động （集まる・集める）. Học theo cặp nhanh hơn học rời.",
+    "vi_du": [
+     {
+      "ja": "人が集まりました。",
+      "vi": "Mọi người đã tụ lại."
+     },
+     {
+      "ja": "資料を集めました。",
+      "vi": "Tôi đã thu thập tài liệu."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Các bậc học ở Nhật",
+    "noi_dung": "小学校 sáu năm, 中学校 ba năm, 高校 ba năm, rồi 大学 bốn năm hoặc 専門学校 hai năm. 大学院 là cao học. Người học gọi là 小学生・中学生・高校生・大学生.",
+    "vi_du": [
+     {
+      "ja": "弟は来年高校に入ります。",
+      "vi": "Em trai tôi sang năm vào cấp ba."
+     },
+     {
+      "ja": "大学院で研究を続けます。",
+      "vi": "Tôi tiếp tục nghiên cứu ở cao học."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Nói về xin việc",
+    "noi_dung": "就職活動 là quá trình xin việc, nói gọn là 就活. Nộp 履歴書 lý lịch, dự 面接 phỏng vấn, nhận 内定 lời hứa tuyển. Vào làm chính thức là 入社.",
+    "vi_du": [
+     {
+      "ja": "来月から就職活動を始めます。",
+      "vi": "Từ tháng sau tôi bắt đầu xin việc."
+     },
+     {
+      "ja": "面接の結果を待っています。",
+      "vi": "Tôi đang chờ kết quả phỏng vấn."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Bốn mùa và mưa dầm",
+    "noi_dung": "Nhật có 四季 bốn mùa rõ. Giữa tháng sáu là 梅雨 mùa mưa dầm, cuối hè sang thu nhiều 台風 bão. Người Nhật rất hay mở đầu câu chuyện bằng thời tiết.",
+    "vi_du": [
+     {
+      "ja": "もう梅雨に入りました。",
+      "vi": "Đã vào mùa mưa dầm rồi."
+     },
+     {
+      "ja": "今日は蒸し暑いですね。",
+      "vi": "Hôm nay nóng ẩm nhỉ."
+     }
+    ]
+   },
+   {
+    "tieu_de": "Đọc bản tin thời tiết",
+    "noi_dung": "晴れ nắng, 曇り nhiều mây, 雨 mưa, 雪 tuyết. 最高気温 nhiệt độ cao nhất, 最低気温 thấp nhất, 降水確率 xác suất mưa. Dự báo thường nói 〜でしょう.",
+    "vi_du": [
+     {
+      "ja": "午後から雨が降るでしょう。",
+      "vi": "Chiều trời sẽ mưa."
+     },
+     {
+      "ja": "降水確率は七十パーセントです。",
+      "vi": "Xác suất mưa là bảy mươi phần trăm."
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "t": "移す",
+    "d": "うつす",
+    "r": "utsusu",
+    "v": "di chuyển, dời",
+    "p": "tha động từ",
+    "vd": "机を窓際に移しました。",
+    "vdv": "Tôi dời bàn ra cạnh cửa sổ.",
+    "a": 0.0,
+    "al": 0.768,
+    "va": 0.768,
+    "val": 2.28
+   },
+   {
+    "t": "伝わる",
+    "d": "つたわる",
+    "r": "tsutawaru",
+    "v": "được truyền đi",
+    "p": "tự động từ",
+    "vd": "うわさが早く伝わりました。",
+    "vdv": "Tin truyền đi rất nhanh.",
+    "a": 3.048,
+    "al": 0.768,
+    "va": 3.816,
+    "val": 2.208
+   },
+   {
+    "t": "残す",
+    "d": "のこす",
+    "r": "nokosu",
+    "v": "để lại",
+    "p": "tha động từ",
+    "vd": "ご飯を残さないでください。",
+    "vdv": "Xin đừng để lại cơm.",
+    "a": 6.024,
+    "al": 0.768,
+    "va": 6.792,
+    "val": 2.136
+   },
+   {
+    "t": "減らす",
+    "d": "へらす",
+    "r": "herasu",
+    "v": "làm giảm",
+    "p": "tha động từ",
+    "vd": "ごみを減らしましょう。",
+    "vdv": "Hãy giảm rác.",
+    "a": 8.928,
+    "al": 0.744,
+    "va": 9.672,
+    "val": 1.512
+   },
+   {
+    "t": "抜ける",
+    "d": "ぬける",
+    "r": "nukeru",
+    "v": "rụng, tuột khỏi",
+    "p": "tự động từ",
+    "vd": "髪が抜けやすいです。",
+    "vdv": "Tóc dễ rụng.",
+    "a": 11.184,
+    "al": 0.672,
+    "va": 11.856,
+    "val": 1.656
+   },
+   {
+    "t": "濡らす",
+    "d": "ぬらす",
+    "r": "nurasu",
+    "v": "làm ướt",
+    "p": "tha động từ",
+    "vd": "タオルを少し濡らします。",
+    "vdv": "Tôi làm ướt khăn một chút.",
+    "a": 13.512,
+    "al": 0.792,
+    "va": 14.304,
+    "val": 1.92
+   },
+   {
+    "t": "乾かす",
+    "d": "かわかす",
+    "r": "kawakasu",
+    "v": "làm khô",
+    "p": "tha động từ",
+    "vd": "髪を乾かしてから出ます。",
+    "vdv": "Tôi sấy khô tóc rồi mới ra.",
+    "a": 16.224,
+    "al": 0.936,
+    "va": 17.16,
+    "val": 2.064
+   },
+   {
+    "t": "溶かす",
+    "d": "とかす",
+    "r": "tokasu",
+    "v": "làm tan",
+    "p": "tha động từ",
+    "vd": "砂糖をお湯で溶かします。",
+    "vdv": "Tôi hoà tan đường bằng nước nóng.",
+    "a": 19.224,
+    "al": 0.744,
+    "va": 19.968,
+    "val": 1.992
+   },
+   {
+    "t": "済ませる",
+    "d": "すませる",
+    "r": "sumaseru",
+    "v": "làm cho xong",
+    "p": "tha động từ",
+    "vd": "昼食を早めに済ませます。",
+    "vdv": "Tôi ăn trưa cho xong sớm.",
+    "a": 21.96,
+    "al": 0.864,
+    "va": 22.824,
+    "val": 2.256
+   },
+   {
+    "t": "進学",
+    "d": "しんがく",
+    "r": "shingaku",
+    "v": "học lên cao hơn",
+    "p": "danh từ",
+    "vd": "大学院に進学したいです。",
+    "vdv": "Tôi muốn học lên cao học.",
+    "a": 25.08,
+    "al": 0.912,
+    "va": 25.992,
+    "val": 2.352
+   },
+   {
+    "t": "専門学校",
+    "d": "せんもんがっこう",
+    "r": "senmon gakkou",
+    "v": "trường nghề",
+    "p": "danh từ",
+    "vd": "専門学校で調理を学びます。",
+    "vdv": "Tôi học nấu ăn ở trường nghề.",
+    "a": 28.344,
+    "al": 1.344,
+    "va": 29.688,
+    "val": 2.712
+   },
+   {
+    "t": "学部",
+    "d": "がくぶ",
+    "r": "gakubu",
+    "v": "khoa, hệ",
+    "p": "danh từ",
+    "vd": "経済学部の学生です。",
+    "vdv": "Tôi là sinh viên khoa kinh tế.",
+    "a": 32.4,
+    "al": 0.696,
+    "va": 33.096,
+    "val": 2.064
+   },
+   {
+    "t": "内定",
+    "d": "ないてい",
+    "r": "naitei",
+    "v": "lời hứa tuyển",
+    "p": "danh từ",
+    "vd": "二社から内定をもらいました。",
+    "vdv": "Tôi được hai công ty hứa tuyển.",
+    "a": 35.16,
+    "al": 0.768,
+    "va": 35.928,
+    "val": 2.232
+   },
+   {
+    "t": "入社",
+    "d": "にゅうしゃ",
+    "r": "nyuusha",
+    "v": "vào công ty",
+    "p": "danh từ",
+    "vd": "四月に入社します。",
+    "vdv": "Tháng tư tôi vào công ty.",
+    "a": 38.16,
+    "al": 0.72,
+    "va": 38.88,
+    "val": 1.776
+   },
+   {
+    "t": "退職",
+    "d": "たいしょく",
+    "r": "taishoku",
+    "v": "nghỉ việc, thôi việc",
+    "p": "danh từ",
+    "vd": "定年で退職しました。",
+    "vdv": "Tôi thôi việc vì đến tuổi.",
+    "a": 40.656,
+    "al": 0.864,
+    "va": 41.52,
+    "val": 1.896
+   },
+   {
+    "t": "転職",
+    "d": "てんしょく",
+    "r": "tenshoku",
+    "v": "đổi chỗ làm",
+    "p": "danh từ",
+    "vd": "転職を考えています。",
+    "vdv": "Tôi đang nghĩ tới chuyện đổi chỗ làm.",
+    "a": 43.416,
+    "al": 0.816,
+    "va": 44.232,
+    "val": 1.92
+   },
+   {
+    "t": "保育士",
+    "d": "ほいくし",
+    "r": "hoikushi",
+    "v": "giáo viên mầm non",
+    "p": "danh từ",
+    "vd": "保育士が足りません。",
+    "vdv": "Thiếu giáo viên mầm non.",
+    "a": 46.152,
+    "al": 0.864,
+    "va": 47.016,
+    "val": 1.584
+   },
+   {
+    "t": "講師",
+    "d": "こうし",
+    "r": "koushi",
+    "v": "giảng viên",
+    "p": "danh từ",
+    "vd": "日本語の講師をしています。",
+    "vdv": "Tôi đang làm giảng viên tiếng Nhật.",
+    "a": 48.6,
+    "al": 0.744,
+    "va": 49.344,
+    "val": 2.136
+   },
+   {
+    "t": "実習",
+    "d": "じっしゅう",
+    "r": "jisshuu",
+    "v": "thực tập, thực hành",
+    "p": "danh từ",
+    "vd": "来週から病院で実習します。",
+    "vdv": "Tuần sau tôi thực tập ở bệnh viện.",
+    "a": 51.48,
+    "al": 0.816,
+    "va": 52.296,
+    "val": 2.616
+   },
+   {
+    "t": "卒論",
+    "d": "そつろん",
+    "r": "sotsuron",
+    "v": "luận văn tốt nghiệp",
+    "p": "danh từ",
+    "vd": "卒論のテーマを決めました。",
+    "vdv": "Tôi đã chọn đề tài luận văn.",
+    "a": 54.912,
+    "al": 0.84,
+    "va": 55.752,
+    "val": 2.16
+   },
+   {
+    "t": "学習",
+    "d": "がくしゅう",
+    "r": "gakushuu",
+    "v": "sự học tập",
+    "p": "danh từ",
+    "vd": "学習の計画を立てます。",
+    "vdv": "Tôi lập kế hoạch học tập.",
+    "a": 57.912,
+    "al": 0.84,
+    "va": 58.752,
+    "val": 2.184
+   },
+   {
+    "t": "四季",
+    "d": "しき",
+    "r": "shiki",
+    "v": "bốn mùa",
+    "p": "danh từ",
+    "vd": "日本は四季がはっきりしています。",
+    "vdv": "Nhật có bốn mùa rõ rệt.",
+    "a": 60.936,
+    "al": 0.576,
+    "va": 61.512,
+    "val": 2.544
+   },
+   {
+    "t": "晴れる",
+    "d": "はれる",
+    "r": "hareru",
+    "v": "trời hửng nắng",
+    "p": "tự động từ",
+    "vd": "午後から晴れました。",
+    "vdv": "Từ chiều trời hửng nắng.",
+    "a": 64.056,
+    "al": 0.624,
+    "va": 64.68,
+    "val": 1.536
+   },
+   {
+    "t": "曇る",
+    "d": "くもる",
+    "r": "kumoru",
+    "v": "trời nhiều mây",
+    "p": "tự động từ",
+    "vd": "朝からずっと曇っています。",
+    "vdv": "Từ sáng trời nhiều mây suốt.",
+    "a": 66.216,
+    "al": 0.648,
+    "va": 66.864,
+    "val": 2.16
+   },
+   {
+    "t": "冷える",
+    "d": "ひえる",
+    "r": "hieru",
+    "v": "lạnh đi",
+    "p": "tự động từ",
+    "vd": "夜は冷えますから気をつけて。",
+    "vdv": "Đêm lạnh nên hãy cẩn thận.",
+    "a": 69.024,
+    "al": 0.648,
+    "va": 69.672,
+    "val": 2.352
+   },
+   {
+    "t": "積もる",
+    "d": "つもる",
+    "r": "tsumoru",
+    "v": "đọng lại, phủ dày",
+    "p": "tự động từ",
+    "vd": "雪が三十センチ積もりました。",
+    "vdv": "Tuyết phủ dày ba mươi xăng ti mét.",
+    "a": 72.024,
+    "al": 0.648,
+    "va": 72.672,
+    "val": 2.448
+   },
+   {
+    "t": "風速",
+    "d": "ふうそく",
+    "r": "fuusoku",
+    "v": "tốc độ gió",
+    "p": "danh từ",
+    "vd": "風速が二十メートルを超えました。",
+    "vdv": "Tốc độ gió vượt hai mươi mét.",
+    "a": 75.12,
+    "al": 0.864,
+    "va": 75.984,
+    "val": 2.64
+   },
+   {
+    "t": "日陰",
+    "d": "ひかげ",
+    "r": "hikage",
+    "v": "bóng mát",
+    "p": "danh từ",
+    "vd": "日陰で休みましょう。",
+    "vdv": "Hãy nghỉ trong bóng mát.",
+    "a": 78.624,
+    "al": 0.672,
+    "va": 79.296,
+    "val": 1.632
+   },
+   {
+    "t": "気圧",
+    "d": "きあつ",
+    "r": "kiatsu",
+    "v": "khí áp",
+    "p": "danh từ",
+    "vd": "低気圧が近づいています。",
+    "vdv": "Vùng áp thấp đang tới gần.",
+    "a": 80.928,
+    "al": 0.744,
+    "va": 81.672,
+    "val": 2.088
+   },
+   {
+    "t": "猛暑",
+    "d": "もうしょ",
+    "r": "moushou",
+    "v": "nắng nóng dữ",
+    "p": "danh từ",
+    "vd": "今年は猛暑が続きました。",
+    "vdv": "Năm nay nắng nóng dữ kéo dài.",
+    "a": 83.76,
+    "al": 0.672,
+    "va": 84.432,
+    "val": 2.232
+   },
+   {
+    "t": "寒波",
+    "d": "かんぱ",
+    "r": "kanpa",
+    "v": "đợt lạnh",
+    "p": "danh từ",
+    "vd": "強い寒波が来ました。",
+    "vdv": "Một đợt lạnh mạnh đã tới.",
+    "a": 86.664,
+    "al": 0.672,
+    "va": 87.336,
+    "val": 1.752
+   },
+   {
+    "t": "干ばつ",
+    "d": "かんばつ",
+    "r": "kanbatsu",
+    "v": "hạn hán",
+    "p": "danh từ",
+    "vd": "干ばつで作物が育ちません。",
+    "vdv": "Hạn hán nên cây không lớn.",
+    "a": 89.088,
+    "al": 0.864,
+    "va": 89.952,
+    "val": 2.496
+   },
+   {
+    "t": "避難",
+    "d": "ひなん",
+    "r": "hinan",
+    "v": "sự sơ tán",
+    "p": "danh từ",
+    "vd": "早めに避難してください。",
+    "vdv": "Xin hãy sơ tán sớm.",
+    "a": 92.448,
+    "al": 0.576,
+    "va": 93.024,
+    "val": 1.992
+   },
+   {
+    "t": "警報",
+    "d": "けいほう",
+    "r": "keihou",
+    "v": "cảnh báo",
+    "p": "danh từ",
+    "vd": "大雨警報が出ました。",
+    "vdv": "Đã có cảnh báo mưa lớn.",
+    "a": 95.016,
+    "al": 0.792,
+    "va": 95.808,
+    "val": 1.92
+   },
+   {
+    "t": "晴天",
+    "d": "せいてん",
+    "r": "seiten",
+    "v": "trời quang",
+    "p": "danh từ",
+    "vd": "今日は晴天に恵まれました。",
+    "vdv": "Hôm nay may được trời quang.",
+    "a": 97.728,
+    "al": 0.816,
+    "va": 98.544,
+    "val": 2.304
+   },
+   {
+    "t": "真夏",
+    "d": "まなつ",
+    "r": "manatsu",
+    "v": "giữa hè",
+    "p": "danh từ",
+    "vd": "真夏は外に出たくありません。",
+    "vdv": "Giữa hè tôi không muốn ra ngoài.",
+    "a": 100.848,
+    "al": 0.744,
+    "va": 101.592,
+    "val": 2.352
+   },
+   {
+    "t": "真冬",
+    "d": "まふゆ",
+    "r": "mafuyu",
+    "v": "giữa đông",
+    "p": "danh từ",
+    "vd": "真冬でも走っています。",
+    "vdv": "Giữa đông tôi vẫn chạy.",
+    "a": 103.944,
+    "al": 0.744,
+    "va": 104.688,
+    "val": 1.944
+   },
+   {
+    "t": "初雪",
+    "d": "はつゆき",
+    "r": "hatsuyuki",
+    "v": "tuyết đầu mùa",
+    "p": "danh từ",
+    "vd": "今朝初雪が降りました。",
+    "vdv": "Sáng nay tuyết đầu mùa đã rơi.",
+    "a": 106.632,
+    "al": 0.912,
+    "va": 107.544,
+    "val": 1.992
+   },
+   {
+    "t": "花粉",
+    "d": "かふん",
+    "r": "kafun",
+    "v": "phấn hoa",
+    "p": "danh từ",
+    "vd": "春は花粉がつらいです。",
+    "vdv": "Mùa xuân phấn hoa làm tôi khổ.",
+    "a": 109.536,
+    "al": 0.648,
+    "va": 110.184,
+    "val": 1.992
+   },
+   {
+    "t": "日の出",
+    "d": "ひので",
+    "r": "hinode",
+    "v": "lúc mặt trời lên",
+    "p": "danh từ",
+    "vd": "山の上で日の出を見ました。",
+    "vdv": "Tôi ngắm mặt trời lên trên núi.",
+    "a": 112.176,
+    "al": 0.672,
+    "va": 112.848,
+    "val": 2.136
+   },
+   {
+    "t": "日の入り",
+    "d": "ひのいり",
+    "r": "hinoiri",
+    "v": "lúc mặt trời lặn",
+    "p": "danh từ",
+    "vd": "冬は日の入りが早いです。",
+    "vdv": "Mùa đông mặt trời lặn sớm.",
+    "a": 114.984,
+    "al": 0.792,
+    "va": 115.776,
+    "val": 2.208
+   },
+   {
+    "t": "気象",
+    "d": "きしょう",
+    "r": "kishou",
+    "v": "khí tượng",
+    "p": "danh từ",
+    "vd": "気象のデータを集めています。",
+    "vdv": "Tôi đang thu thập dữ liệu khí tượng.",
+    "a": 117.984,
+    "al": 0.648,
+    "va": 118.632,
+    "val": 2.328
+   }
+  ],
+  "mp3": "n3-tu-32.mp3",
+  "dur": 120.96
+ }
+]
