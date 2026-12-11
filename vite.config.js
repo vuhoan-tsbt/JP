@@ -73,7 +73,7 @@ function localAudioPlugin() {
 }
 
 export default defineConfig({
-  base: './',
+  base: '/JP/',
   plugins: [vue(), localAudioPlugin()],
   resolve: {
     alias: {
